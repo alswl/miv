@@ -48,8 +48,10 @@ set autoread
 augroup user_general
 	autocmd!
 	autocmd BufWritePost .vimrc source ~/.vimrc
-	autocmd BufWinLeave *.* silent! mkview 1
-	autocmd BufWinEnter *.* silent! loadview 1
+	autocmd BufWinLeave *
+		\ if exists('b:miv_view_slot') || expand('<afile>:t') =~# '\.'
+		\ | execute 'silent! mkview ' . get(b:, 'miv_view_slot', 1) | endif
+	autocmd BufWinEnter *.* if !exists('b:miv_view_slot') | silent! loadview 1 | endif
 augroup END
 
 " Restoring a view must not restore a stale working directory.
