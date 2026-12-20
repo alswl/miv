@@ -173,7 +173,7 @@ sessions.
 |-----|--------|
 | `<leader>mv` | Toggle in-buffer Markdown rendering (markview.nvim, Obsidian-like — NeoVim) |
 | `<leader>lp` | Live-preview Markdown in the browser, with local PlantUML/D2 rendering (NeoVim) |
-| `<leader>r…` | Local review with an agent (fude.nvim, NeoVim), same suffixes as upstream `<leader>e*`: `rt`/`rq` toggle/stop, `rc` comment, `rS` suggest, `rv` view, `rr` reply, `rf` files, `rd` diff, `rp` side panel, `rC`/`r]`/`r[` scope, `rl` list comments, `rm`/`rM` viewed, `rR` reload; `]f`/`[f` next/prev file |
+| `<leader>r…` | Local review with an agent (fude.nvim, NeoVim), same suffixes as upstream `<leader>e*`: `rt`/`rq` toggle/stop, `rc` comment, `rS` suggest, `rv` view, `rr` reply, `rf` files, `rd` diff, `rp` side panel, `rC`/`r]`/`r[` scope, `rl` list comments, `rm`/`rM` viewed, `rR` reload; `]f`/`[f` next/prev changed file, `]h`/`[h` next/prev hunk in the diff split, `]c`/`[c` next/prev comment in the current file |
 | `<leader>p` | Paste clipboard image (NeoVim, img-clip.nvim): saved to the front-matter `typora-copy-images-to` path or `document.assets/`, then linked at the cursor. Vim uses its legacy helper |
 | `<leader>P` | Save an image from a clipboard path into assets (legacy helper) |
 | `<leader>N` | Open preview in MacDown (macOS) |

@@ -167,6 +167,8 @@ if fude then
 	review("<leader>rf", "<Cmd>FudeReviewFiles<CR>", "Changed files")
 	review("]f", "<Cmd>FudeReviewNextFile<CR>", "Next file")
 	review("[f", "<Cmd>FudeReviewPrevFile<CR>", "Previous file")
+	review("]h", "<Cmd>normal! ]c<CR>", "Next diff hunk")
+	review("[h", "<Cmd>normal! [c<CR>", "Previous diff hunk")
 	review("<leader>rd", "<Cmd>FudeReviewDiff<CR>", "Toggle diff")
 	review("<leader>rp", "<Cmd>FudeReviewPanel<CR>", "Toggle side panel")
 	review("<leader>rC", "<Cmd>FudeReviewScope<CR>", "Select scope")
